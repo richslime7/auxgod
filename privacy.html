@@ -19,6 +19,7 @@
 
 <h2>Voice</h2>
 <p>When the bot is in a voice channel it receives the channel's audio, which is how Discord bots hear voice commands. Audio is processed on the operator's computer to listen for the wake phrase and turn a spoken command into text. Voice audio is not recorded to disk or sent to any outside service.</p>
+<p>The bot only listens to people who have the server's <b>Voice Commands</b> role, and it ignores everyone else's audio. Anyone can turn it on or off for themselves with <code>/voicecommands on</code> or <code>/voicecommands off</code>.</p>
 
 <h2>Messages</h2>
 <p>The bot reads messages only to do its job: audio files posted where music is allowed (to play them), and music commands typed in the wrong channel (to remove them and point to the right one). It doesn't keep message text.</p>
